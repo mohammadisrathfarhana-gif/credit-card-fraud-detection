@@ -1,0 +1,10 @@
+feature,importance
+repeat_retailer,0.024511427200518014
+used_chip,0.026105262865781072
+online_order,0.041492040190181045
+used_pin_number,0.05661536712076972
+transaction_hour,0.1315482397956776
+transaction_amount,0.15630357269927356
+distance_from_last_transaction,0.16742092161101138
+ratio_to_median_purchase_price,0.18937961318181795
+distance_from_home,0.2066235553349698
